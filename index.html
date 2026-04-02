@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>治愈猫猫</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="container">
+        <h1 id="main-title">治愈猫猫空间</h1>
+        <p class="hint">Press SPACE to get a new cat 🐾</p>
+        <div class="image-frame">
+            <div class="loading-spinner"></div>
+            <img id="cat-image" src="https://via.placeholder.com/600x400?text=Loading..." alt="治愈猫猫">
+        </div>
+        <div class="interaction-area">
+            <button id="like-button" class="like-button">
+                ❤️ <span id="like-count">0</span>
+            </button>
+            <p id="cat-message" class="cat-message"></p>
+        </div>
+    </div>
+    <div id="floating-hearts-container"></div>
+    <div id="surprise-mode-container" class="surprise-mode-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>
